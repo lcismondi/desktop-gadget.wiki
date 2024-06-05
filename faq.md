@@ -1,0 +1,1 @@
+¿Puedo emular el firmware?
