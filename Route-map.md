@@ -38,7 +38,7 @@ El enfoque de esta fase es el desarrollo y la integración de una API robusta, p
 Incorporar parlante y micrófono
 
 ## Firmware
-* Implementar OTA o un mecanismo de actualización de firmware de forma remota y la comunicación entre dispositivos.
+* Implementar OTA o un mecanismo de actualización de firmware de forma remota y la comunicación entre dispositivos. Incluyendo mensajes personalizados a todos los dispositivos conectados y comunicación entre la comunidad de unidades.
 
 ## Software
 Desarrollar el API getway para consumir los servicios de las funcionalidades especiales, para abstraer los dispositivos de las fuentes de datos:
@@ -47,7 +47,7 @@ Desarrollar el API getway para consumir los servicios de las funcionalidades esp
 * Contador de redes sociales
 
 # V3: OS
-En esta etapa, Digit evoluciona para incluir un sistema operativo (OS) propio. Este OS estará optimizado para las capacidades y el hardware del dispositivo, proporcionando una plataforma sólida y escalable para futuras actualizaciones y aplicaciones.
+En esta etapa, Digit evoluciona para incluir un sistema operativo (OS) propio. Este OS estará optimizado para las capacidades y el hardware del dispositivo, proporcionando una plataforma sólida y escalable para futuras actualizaciones y aplicaciones. Las funcionalizades comienzan a ser APPs independientes que se pueden activar o desactivar según la necesidad o personalización.
 
 **Objetivos**
 * Diseñar y desarrollar un sistema operativo dedicado.
